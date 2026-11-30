@@ -51,26 +51,6 @@ MSSV: 2667206030026
 - **Video & Link bổ trợ**: 
 
 ---
-## 📂 Mẫu cấu trúc file/thư mục con bên trong thư mục lớn
-```
-📂 MH23. Vận động trị liệu (I & II)
-├── 📑 00. MỤC LỤC & ĐỀ CƯƠNG (MOC).md
-├── 📑 01. TÀI LIỆU & LINK THAM KHẢO.md
-├── 📑 02. NGÂN HÀNG CÂU HỎI & ĐỀ THI.md
-├── 📂 Bài học Lý thuyết
-│   ├── 📑 Bài 1 - Nguyên lý tập vận động.md
-│   ├── 📑 Bài 2 - Các bài tập kéo giãn.md
-│   └── ...
-├── 📂 Kỹ thuật Thực hành
-│   ├── 📑 Kỹ thuật tập thụ động.md
-│   ├── 📑 Kỹ thuật tập có kháng lực.md
-│   └── ...
-└── 📂 Nhật ký Thực tập Lâm sàng
-    ├── 📑 Case lâm sàng 1 - Liệt nửa người.md
-    └── ...
-```
-
----
 
 
 ## ✍️ Nhật Ký Cập Nhật (Changelog)

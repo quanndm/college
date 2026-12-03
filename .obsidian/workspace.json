@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "ba4d9924adb31b82",
+        "id": "e7eb88215ce7547a",
         "type": "tabs",
         "children": [
           {
-            "id": "febdcd99e2ced059",
+            "id": "9e9d09a6fb21c7c3",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.4 Templates/Template thực hành.md",
-                "mode": "source",
-                "source": false
+                "file": "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/CHUONG-TRINH-DAO-TAO-KY-THUAT-PHUC-HOI-CHUC-NANG.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Template thực hành"
+              "icon": "lucide-file-text",
+              "title": "CHUONG-TRINH-DAO-TAO-KY-THUAT-PHUC-HOI-CHUC-NANG"
             }
           }
         ]
@@ -78,7 +76,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 445.5
+    "width": 445.5,
+    "collapsed": true
   },
   "right": {
     "id": "b4b4bd4f9014a1b5",
@@ -178,7 +177,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "febdcd99e2ced059",
+  "active": "9e9d09a6fb21c7c3",
   "lastOpenFiles": [
     "README.md",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.4 Templates/Template case lâm sàng.md",

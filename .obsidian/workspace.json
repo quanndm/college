@@ -11,10 +11,12 @@
             "id": "3c17626baf8895bb",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Tab mới"
+              "type": "pdf",
+              "state": {
+                "file": "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/takenotesGP2/Cơ thân mình - cơ hoành - ống bẹn GP2.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Cơ thân mình - cơ hoành - ống bẹn GP2"
             }
           }
         ]
@@ -174,8 +176,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3c17626baf8895bb",
+  "active": "8a4d401fa01b03f4",
   "lastOpenFiles": [
+    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/Hướng dẫn chẩn đoán và điều trị bệnh Cơ Xương Khớp 2014.pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/GP1.pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/GP2.pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/THỰC HÀNH GIẢI PHẪU.pdf",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/CHUONG-TRINH-DAO-TAO-KY-THUAT-PHUC-HOI-CHUC-NANG.pdf",
     "README.md",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.4 Templates/Template case lâm sàng.md",
@@ -199,10 +205,6 @@
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/3 - PAPERS/tham khảo 2/_NOTE_.md",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/3 - PAPERS/tham khảo 2/The-musculoskeletal-pain-literacy-questionnaire-(M.pdf",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/3 - PAPERS/tham khảo 2/Perspectives-on-an-advanced-practice-physiotherapy.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/3 - PAPERS/tham khảo 2/Patient-experiences-of-diagnostic-uncertainty-in-m.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/3 - PAPERS/tham khảo 2/Insomnia-severity-and-its-impact-on-health-related.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/3 - PAPERS/tham khảo 2/Foot-exercise-plus-education-versus-brief-advice-f.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/3 - PAPERS/tham khảo 2/Experiences-of-telehealth-e-mentoring-within-postg.pdf",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/3 - PAPERS/tham khảo 1/_NOTE_.md",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/TỔNG HỢP - Tham Khảo phương pháp PHCN - VLTL.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH10. Vi sinh - Ký sinh trùng ✅/01. TÀI LIỆU & LINK THAM KHẢO.md",

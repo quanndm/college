@@ -1,4 +1,3 @@
-# 1. Câu hỏi lượng giá 
 1. Hội Y tá - Điều dưỡng Việt Nam thành lập ngày tháng năm nào?
 
 

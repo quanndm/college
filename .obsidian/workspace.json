@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "92c20837ca26a5d2",
+        "id": "30541b3259b8c3b9",
         "type": "tabs",
         "children": [
           {
-            "id": "92b0331a19f80f6a",
+            "id": "83e2a2eb2968845d",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -74,7 +74,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 241.5
+    "width": 426.5,
+    "collapsed": true
   },
   "right": {
     "id": "b4b4bd4f9014a1b5",
@@ -174,8 +175,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "92b0331a19f80f6a",
+  "active": "83e2a2eb2968845d",
   "lastOpenFiles": [
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/2000 Câu Trắc Nghiệm Sinh Lý Học BSNT Thông Chia Sẻ .pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/Atlas Sinh lý học.pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/GP1.pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/S - GT-GIAI-PHAU-SINH-LY.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 1 - Lịch sử ngành điều dưỡng Việt Nam.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 6.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 5.md",
@@ -186,9 +191,6 @@
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/6 - Hướng dẫn quy trình kỹ thuật phục hồi chức năng - BVĐK Y dược cổ truyền – Phục hồi chức năng.pdf",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/5 - Hướng dẫn quy trình kỹ thuật chuyên ngành Phục hồi chức năng - Đợt 3.pdf",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/4 - Hướng dẫn quy trình kỹ thuật chuyên ngành Phục hồi chức năng - Đợt 2.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/QĐ 5110 - Vật lí trị liệu - PHCN cơ bản.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/3 - Hướng dẫn quy trình kỹ thuật chuyên ngành Phục hồi chức năng - Đợt 1.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/2 - Hướng dẫn chẩn đoán và điều trị bệnh Cơ Xương Khớp 2014.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 4.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 3.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/2 - Xương cột sống (Columna vertebralis) ✅.md",
@@ -211,7 +213,6 @@
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/00. MỤC LỤC & ĐỀ CƯƠNG.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH14. Dược lý/00. MỤC LỤC & ĐỀ CƯƠNG.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH13. Bệnh học cơ sở/01. TÀI LIỆU & LINK THAM KHẢO.md",
-    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH11. Sinh học và Di truyền/00. MỤC LỤC & ĐỀ CƯƠNG.md",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/1 - PHCN/BT_PHCN_dau_goi.jpg",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/co_cam_mong.png",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/co_ham_mong.png",

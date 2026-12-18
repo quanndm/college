@@ -100,7 +100,7 @@
 - **Đặc điểm hình thái:**
     - **Mỏm nha (dens):** Nhô lên từ thân đốt sống, đóng vai trò là trục quay cho C1.
     - **Thân đốt sống:** Dày và khỏe nhất trong các đốt sống cổ (để đỡ mỏm nha và chịu lực).
-    - **Mỏm gai:** Rất lớn, **chẻ đôi** ở đỉnh \(\rightarrow \) là mỏm gai cổ đầu tiên **có thể sờ thấy** từ bên ngoài.
+    - **Mỏm gai:** Rất lớn, **chẻ đôi** ở đỉnh => là mỏm gai cổ đầu tiên **có thể sờ thấy** từ bên ngoài.
 - **Chức năng (Khớp đội – trục):**
     - Cho phép đầu quay sang trái/phải (thực hiện động tác **lắc đầu**).
     - Chiếm tới **50% biên độ quay** của toàn bộ vùng cổ.

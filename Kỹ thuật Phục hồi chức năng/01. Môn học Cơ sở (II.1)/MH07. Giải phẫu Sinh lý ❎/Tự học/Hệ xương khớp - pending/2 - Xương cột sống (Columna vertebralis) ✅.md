@@ -14,7 +14,7 @@
 # 2. Đặc điểm chung của 1 đốt sống
 ![[xuong_dot_song_1.png|645]]
 ![[xuong_dot_song_3.png]]
-![[xuong_dot_song_2.png]]
+
 - **Dựa vào hình, một đốt sống điển hình được cấu tạo gồm các phần chính sau:**
 	Một đốt sống điển hình được cấu tạo gồm 3 thành phần chính xếp theo sơ đồ không gian từ trước ra sau:
 	
@@ -33,10 +33,11 @@
 	    - **2 Mỏm ngang (Processus transversus):** Hai nhánh xương nhô đối xứng, chạy ngang sang hai bên.
 	    - **4 Mỏm khớp (Processus articularis):** Gồm 2 mỏm khớp trên và 2 mỏm khớp dưới. Mỗi mỏm khớp đều có một **diện khớp (mặt khớp)** nhẵn để liên kết với đốt sống lân cận. (**facet joints** - khớp liên mỏm khớp)
 		    - **Diện khớp (articular facet - articular surface):** 
-			    - Diện sườn trên - dưới (Superior - Inferior costal facet)
-			    - Diện sườn ngang (Transverse costal facet)
-			    - Diện khớp trên - dưới (Superior - Inferior articular facet)
+			    - Diện sườn trên - dưới (Superior - Inferior costal facet) (Nằm ở thân đốt sống)
+			    - Diện sườn ngang (Transverse costal facet) (Nằm ở mỏm ngang)
+			    - Diện khớp trên - dưới (Superior - Inferior articular facet) (Nằm ở trên và dưới của cung đốt sống )
 
+![[xuong_dot_song_2.png]]
 - **Sự liên kết giữa các đống sống và chức năng liên quan** 
 	- **Ống sống (Canalis vertebralis):**
 	    - **Hình thành:** Do các **lỗ đốt sống** xếp chồng liên tục lên nhau tạo thành.
@@ -76,7 +77,7 @@
     - Nâng đỡ đầu.
     - Bảo vệ tủy sống cổ.
     - Cho phép đầu và cổ thực hiện nhiều động tác như gấp, duỗi, nghiêng và xoay.
-- **Vị trí:** Đốt sống C1 nằm ngay tại lỗ chẩm (một lỗ lớn thuộc khối xương đầu mặt sọ).
+- **Vị trí:** Đốt sống C1 nằm ngay tại lỗ chẩm xương xọ
 - **Mục đích giải phẫu:** Nơi đây hành chức như một lối đi an toàn để đưa vùng tủy sống (hệ thần kinh trung ương nối liền với bộ não) đi xuống. Vị trí này cực kỳ quan trọng vì nó bảo vệ cả trục thần kinh lẫn hệ thống mạch máu nuôi dưỡng toàn bộ cột sống và cơ thể.
 
 - Các đốt sống cổ được chia thành:

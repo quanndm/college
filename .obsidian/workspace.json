@@ -4,21 +4,33 @@
     "type": "split",
     "children": [
       {
-        "id": "30541b3259b8c3b9",
+        "id": "0bfaec83d26af2cf",
         "type": "tabs",
         "children": [
           {
-            "id": "83e2a2eb2968845d",
+            "id": "4c8a613c785f1b23",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/1 - Xương đầu mặt.md",
+                "file": "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/2 - Xương cột sống (Columna vertebralis) ✅.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1 - Xương đầu mặt"
+              "title": "2 - Xương cột sống (Columna vertebralis) ✅"
+            }
+          },
+          {
+            "id": "017fc86b11993b12",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/xuong_dot_song_3.png"
+              },
+              "icon": "lucide-image",
+              "title": "xuong_dot_song_3"
             }
           }
         ]
@@ -78,7 +90,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 426.5
+    "width": 426.5,
+    "collapsed": true
   },
   "right": {
     "id": "b4b4bd4f9014a1b5",
@@ -178,11 +191,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "83e2a2eb2968845d",
+  "active": "4c8a613c785f1b23",
   "lastOpenFiles": [
+    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/xuong_dot_song_3.png",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/2 - Xương cột sống (Columna vertebralis) ✅.md",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/1 - Xương đầu mặt.md",
+    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/Xuong-so-nhin-truoc.png",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/4 - Xương chi trên (Ossa membri superioris) ✅.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/3 - Xương lồng ngực (Thoracic Cage; Rib Cage; Thorax).md",
-    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/2 - Xương cột sống (Columna vertebralis) ✅.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/2000 Câu Trắc Nghiệm Sinh Lý Học BSNT Thông Chia Sẻ .pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/Atlas Sinh lý học.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/GP1.pdf",
@@ -198,7 +214,6 @@
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/5 - Hướng dẫn quy trình kỹ thuật chuyên ngành Phục hồi chức năng - Đợt 3.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 4.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 3.md",
-    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/1 - Xương đầu mặt.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/5 - Xương chi dưới (Ossa membri inferioris) (đang học khớp).md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/Đại cương Giải phẫu - Hệ vận động.md",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/3 - PAPERS/tham khảo 1/_NOTE_.md",
@@ -223,8 +238,6 @@
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/bung_sau_co_nhi_than.png",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/bung_truoc_co_nhi_than.png",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/co_bam_da_co.png",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/co_uc_don_chum.png",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/co_hoanh.png",
     "Chưa đặt tên.canvas"
   ]
 }

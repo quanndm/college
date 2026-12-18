@@ -164,12 +164,13 @@ Về mặt hình thái, các đốt sống cổ được chia thành hai nhóm c
 ![[xuong_cot_song_2.png]]
 ## 5.2 Đặc điểm chung Đốt sống ngực điển hình (T2 – T9)
 ![[xuong_cot_song_3.png]]
-- - **a. Thân đốt sống:**
+- **a. Thân đốt sống:**
     - **Hình thái:** Lớn hơn thân đốt sống cổ, có dạng gần giống hình tim.
     - **Diện khớp sườn (Hố sườn):** Nằm ở hai bên thân đốt sống để khớp với đầu xương sườn.
     - **Cơ chế khớp:** Đa số các đốt có **hai hố sườn khớp (hố sườn trên và hố sườn dưới)**. Hố sườn dưới của đốt trên kết hợp với hố sườn trên của đốt dưới ngay sát nó tạo thành một hố khớp trọn vẹn cho đầu của một xương sườn.
 - **b. Cung đốt sống:**
     - **Cấu trúc:** Cuống cung và mảnh cung dày, chắc chắn.
+    - 
     - **Lỗ đốt sống:** Nhỏ hơn đốt sống cổ và có hình dạng gần như tròn (như hình số 6 ở ảnh minh họa).
 - **c. Mỏm ngang :**
     - **Định hướng:** Dài, khỏe, hướng ra ngoài và chếch ra sau.

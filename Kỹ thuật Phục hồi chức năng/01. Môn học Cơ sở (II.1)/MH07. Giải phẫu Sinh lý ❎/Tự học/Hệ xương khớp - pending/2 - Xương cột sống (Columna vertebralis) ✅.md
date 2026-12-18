@@ -77,7 +77,7 @@
     - Nâng đỡ đầu.
     - Bảo vệ tủy sống cổ.
     - Cho phép đầu và cổ thực hiện nhiều động tác như gấp, duỗi, nghiêng và xoay.
-- **Vị trí:** Đốt sống C1 nằm ngay tại lỗ chẩm xương xọ
+- **Vị trí:** Đốt sống C1 nằm ngay tại lỗ chẩm xương sọ
 - **Mục đích giải phẫu:** Nơi đây hành chức như một lối đi an toàn để đưa vùng tủy sống (hệ thần kinh trung ương nối liền với bộ não) đi xuống. Vị trí này cực kỳ quan trọng vì nó bảo vệ cả trục thần kinh lẫn hệ thống mạch máu nuôi dưỡng toàn bộ cột sống và cơ thể.
 
 - Các đốt sống cổ được chia thành:

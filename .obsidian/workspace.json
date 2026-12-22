@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "0bfaec83d26af2cf",
+        "id": "780bbca2cce9b870",
         "type": "tabs",
         "children": [
           {
-            "id": "4c8a613c785f1b23",
+            "id": "e11ecc3691d91f2e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/2 - Xương cột sống (Columna vertebralis) ✅.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "2 - Xương cột sống (Columna vertebralis) ✅"
+              "title": "Tab mới"
             }
           }
         ]
@@ -78,8 +74,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 426.5,
-    "collapsed": true
+    "width": 426.5
   },
   "right": {
     "id": "b4b4bd4f9014a1b5",
@@ -90,7 +85,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "749d270132228ab5",
+            "id": "2b95f2d90e83cfb9",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -179,29 +174,29 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4c8a613c785f1b23",
+  "active": "e11ecc3691d91f2e",
   "lastOpenFiles": [
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/xuong_dot_song_3.png",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 3 - An toàn người bệnh và kiểm soát nhiễm khuẩn.md",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 3 - An toàn người bệnh và Kiểm soát nhiễm khuẩn.pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 1 - Lịch sử ngành điều dưỡng Việt Nam.md",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 6 - Giáo dục sức khỏe và nâng cao sức khỏe con người.pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 4 - Dấu hiệu sinh tồn.pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 1 - Lịch sử ngành Điều dưỡng Việt Nam.pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 5 - Nhận định sức khỏe.pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/4 - Xương chi trên (Ossa membri superioris) ✅.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/2 - Xương cột sống (Columna vertebralis) ✅.md",
+    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/xuong_dot_song_3.png",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/1 - Xương đầu mặt.md",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.2. Hình ảnh & Video/Xuong-so-nhin-truoc.png",
-    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/4 - Xương chi trên (Ossa membri superioris) ✅.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/3 - Xương lồng ngực (Thoracic Cage; Rib Cage; Thorax).md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/2000 Câu Trắc Nghiệm Sinh Lý Học BSNT Thông Chia Sẻ .pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/Atlas Sinh lý học.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/GP1.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/S - GT-GIAI-PHAU-SINH-LY.pdf",
-    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 1 - Lịch sử ngành điều dưỡng Việt Nam.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 6.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 5.md",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/10 - Cách viết và xuất bản bài báo.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/9 - QĐ 5110 - Vật lí trị liệu - PHCN cơ bản.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/8 - Viêm quanh khớp vai - Chẩn đoán và điều trị.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/7 - Phát hiện và điều trị bệnh đột quỵ.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/6 - Hướng dẫn quy trình kỹ thuật phục hồi chức năng - BVĐK Y dược cổ truyền – Phục hồi chức năng.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/5 - Hướng dẫn quy trình kỹ thuật chuyên ngành Phục hồi chức năng - Đợt 3.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 4.md",
-    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 3.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/5 - Xương chi dưới (Ossa membri inferioris) (đang học khớp).md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/Đại cương Giải phẫu - Hệ vận động.md",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/3 - PAPERS/tham khảo 1/_NOTE_.md",

@@ -3,7 +3,7 @@
 
 2. **Chuẩn năng lực 2012 gồm mấy lĩnh vực?**
 - Gồm 3 lĩnh vực
-	- Lĩnh vực 1: năng lực thực hành chăm sóc
+	- Lĩnh vực 1: Năng lực thực hành chăm sóc
 	- Lĩnh vực 2: Quản lý và phát triển nghề nghiệp
 	- Lĩnh vực 3: Hành nghề theo pháp luật và đạo đức 
 

@@ -4,33 +4,33 @@
     "type": "split",
     "children": [
       {
-        "id": "707fed8c401fabe1",
+        "id": "0c3d0181f09e50b9",
         "type": "tabs",
         "children": [
           {
-            "id": "4fec05fe1c32376f",
+            "id": "a3db0836dfbfbe34",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 6 - Giáo dục và nâng cao sức khỏe.md",
+                "file": "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 7 - Chăm sóc cơ bản và tiện nghi.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bài 6 - Giáo dục và nâng cao sức khỏe"
+              "title": "Bài 7 - Chăm sóc cơ bản và tiện nghi"
             }
           },
           {
-            "id": "a548e56a58dc57ff",
+            "id": "71f26aca2fbc5822",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 6 - Giáo dục sức khỏe và nâng cao sức khỏe con người.pdf"
+                "file": "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 7 - Chăm sóc cơ bản và tiện nghi.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "Bài 6 - Giáo dục sức khỏe và nâng cao sức khỏe con người"
+              "title": "Bài 7 - Chăm sóc cơ bản và tiện nghi"
             }
           }
         ]
@@ -190,15 +190,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4fec05fe1c32376f",
+  "active": "a3db0836dfbfbe34",
   "lastOpenFiles": [
-    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 6 - Giáo dục sức khỏe và nâng cao sức khỏe con người.pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 7 - Chăm sóc cơ bản và tiện nghi.pdf",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 7 - Chăm sóc cơ bản và tiện nghi.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 6 - Giáo dục và nâng cao sức khỏe.md",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 6 - Giáo dục sức khỏe và nâng cao sức khỏe con người.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 5 - Nhận định sức khỏe.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 9.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 5 - Nhận định sức khỏe.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 8.md",
-    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 7.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 4 - Dấu hiệu sinh tồn.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 4 - Dấu hiệu sinh tồn.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 3 - An toàn người bệnh và kiểm soát nhiễm khuẩn.md",
@@ -215,7 +216,6 @@
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/Atlas Sinh lý học.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/GP1.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tài liệu tham khảo/S - GT-GIAI-PHAU-SINH-LY.pdf",
-    "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/Tài liệu khác/10 - Cách viết và xuất bản bài báo.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/5 - Xương chi dưới (Ossa membri inferioris) (đang học khớp).md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH07. Giải phẫu Sinh lý ❎/Tự học/Hệ xương khớp - pending/Đại cương Giải phẫu - Hệ vận động.md",
     "Kỹ thuật Phục hồi chức năng/03. Tài liệu tham khảo & Biểu mẫu/3.1. Giáo trình & Sách điện tử/3 - PAPERS/tham khảo 1/_NOTE_.md",

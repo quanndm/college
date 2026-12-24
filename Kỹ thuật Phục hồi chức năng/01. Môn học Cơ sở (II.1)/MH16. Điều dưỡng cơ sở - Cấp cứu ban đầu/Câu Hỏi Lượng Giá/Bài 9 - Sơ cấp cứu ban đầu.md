@@ -14,7 +14,7 @@
 	 - **T**: thời gian, gọi cấp cứu ngay 
 
 4. **Làm gì khi người bệnh nghẹn bất tỉnh?**
-	-  đặt nằm xuống, làm CPR
+	- Đặt nằm xuống, làm CPR
 	- Nhờ người gọi cấp cứu ngay
 	- Mở miệng xem dị vật khi thổi ngạt
 	- Chỉ lấy dị vật khi nhìn thấy

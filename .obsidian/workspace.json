@@ -4,33 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "09e931132f62e198",
+        "id": "c5e8a04551589fc0",
         "type": "tabs",
         "children": [
           {
-            "id": "567a942fc140bd4f",
+            "id": "1e4f0aeb32e461c1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 9 - Sơ cấp cứu ban đầu.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Bài 9 - Sơ cấp cứu ban đầu"
-            }
-          },
-          {
-            "id": "7deffe539bc67381",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 9 - Sơ cấp cứu ban đầu.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Bài 9 - Sơ cấp cứu ban đầu"
+              "title": "Tab mới"
             }
           }
         ]
@@ -190,10 +174,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "567a942fc140bd4f",
+  "active": "1606db62b24a8d13",
   "lastOpenFiles": [
-    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 9 - Sơ cấp cứu ban đầu.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 9 - Sơ cấp cứu ban đầu.md",
+    "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 9 - Sơ cấp cứu ban đầu.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 8 - Quản lý chăm sóc.md",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Tài Liệu Tham Khảo/Bài 8 - Quản lý chăm sóc.pdf",
     "Kỹ thuật Phục hồi chức năng/01. Môn học Cơ sở (II.1)/MH16. Điều dưỡng cơ sở - Cấp cứu ban đầu/Câu Hỏi Lượng Giá/Bài 7 - Chăm sóc cơ bản và tiện nghi.md",
